@@ -1,0 +1,24 @@
+{
+  "brand": "Acme Auth",
+  "aliases": ["Acme"],
+  "domain": "acmeauth.dev",
+  "sells": "authentication API for B2B SaaS",
+  "description": "Acme Auth is an authentication API for B2B SaaS teams that need login, SSO and SAML without building it themselves.",
+  "buyers": "founders and engineers at 5-200 person SaaS companies",
+  "market": "US",
+  "languages": ["en"],
+  "devtool": true,
+  "docs": "https://acmeauth.dev/docs",
+  "package": "acme-auth",
+  "audiences": [
+    {"title": "SaaS founders", "blurb": "founders of 5-50 person B2B SaaS companies"},
+    {"title": "Platform engineers", "blurb": "engineers who own login and SSO"}
+  ],
+  "not_confused_with": [
+    {"name": "Acme Corp", "domain": "acme.example", "terms": ["anvils", "cartoons"]}
+  ],
+  "competitors": {
+    "Keystone": {"domain": "keystone.io", "aliases": ["Keystone ID"]},
+    "Gatehouse": "gatehouse.com"
+  }
+}
