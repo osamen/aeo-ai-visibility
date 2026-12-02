@@ -1,0 +1,13 @@
+# <Brand>
+
+> <One-sentence description of what the brand does and who it is for.>
+
+## Key pages
+- [Pricing](https://example.com/pricing): plans, limits and prices as text
+- [Docs](https://example.com/docs): setup and API reference
+- [Compare](https://example.com/compare): honest comparisons with alternatives
+- [Blog](https://example.com/blog): dated guides and original data
+
+## Contact
+- Sales: sales@example.com
+- Support: support@example.com
